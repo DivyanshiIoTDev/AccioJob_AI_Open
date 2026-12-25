@@ -3,3 +3,15 @@
 .venv/
 __pycache__/
 .pytest_cache/
+
+
+# Ignore a specific dataset folder
+data/
+
+
+# Or ignore large file extensions
+*.csv
+*.zip
+*.parquet
+*.h5
+*.json
